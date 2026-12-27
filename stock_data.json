@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-27T06:58:53.671945",
+  "lastUpdate": "2026-12-27T14:26:02.993194",
   "stocks": {
     "TSM": {
       "name": "台積電 TSMC",
@@ -7,7 +7,7 @@
       "price": 348.11,
       "change": -1.74,
       "changePercent": -0.5,
-      "timestamp": "2026-12-27T06:58:53.555361"
+      "timestamp": "2026-12-27T14:26:02.867840"
     },
     "NVDA": {
       "name": "NVIDIA 輝達",
@@ -15,7 +15,7 @@
       "price": 141.83,
       "change": 1.02,
       "changePercent": 0.72,
-      "timestamp": "2026-12-27T06:58:53.671864"
+      "timestamp": "2026-12-27T14:26:02.993120"
     }
   }
 }
