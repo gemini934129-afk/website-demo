@@ -1,21 +1,21 @@
 {
-  "lastUpdate": "2026-12-30T13:59:27.913205",
+  "lastUpdate": "2026-12-30T20:41:20.755077",
   "stocks": {
     "TSM": {
       "name": "台積電 TSMC",
       "symbol": "2330.TW / TSM",
-      "price": 342.59,
-      "change": -5.44,
-      "changePercent": -1.56,
-      "timestamp": "2026-12-30T13:59:27.754466"
+      "price": 342.1,
+      "change": -0.49,
+      "changePercent": -0.14,
+      "timestamp": "2026-12-30T20:41:20.653048"
     },
     "NVDA": {
       "name": "NVIDIA 輝達",
       "symbol": "NVDA",
-      "price": 140.11,
-      "change": -1.74,
-      "changePercent": -1.23,
-      "timestamp": "2026-12-30T13:59:27.913126"
+      "price": 136.43,
+      "change": -3.68,
+      "changePercent": -2.63,
+      "timestamp": "2026-12-30T20:41:20.755014"
     }
   }
 }
